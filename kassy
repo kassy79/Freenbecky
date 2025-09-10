@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreenBecky World</title>
+  <head>
+  <style>
+    body {
+      background-color: #6a0dad; /* morado elegante */
+      color: #ffffff; /* texto blanco para contraste */
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1, h2 {
+      color: #ffffff; /* morado claro para títulos */
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.1); /* cajitas semitransparentes */
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .bio img {
+      border-radius: 15px;
+      max-width: 200px;
+      margin-right: 20px;
+    }
+
+    .bio {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+  </style>
+</head>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, #fff0f5, #e6f0ff);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ff6699, #6699ff);
+      color: white;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    nav {
+      background: #222;
+      padding: 14px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff99cc;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff6699;
+      border-left: 6px solid #6699ff;
+      padding-left: 10px;
+      margin-bottom: 25px;
+    }
+    .bio, .serie {
+      display: flex;
+      gap: 25px;
+      margin-bottom: 50px;
+      align-items: center;
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .bio:hover, .serie:hover {
+      transform: scale(1.02);
+    }
+    .bio img, .serie img {
+      width: 250px;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+    .bio img:hover, .serie img:hover {
+      transform: scale(1.05);
+    }
+    .bio div, .serie div {
+      flex: 1;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      font-size: 14px;
+      position: relative;
+    }
+    footer::after {
+      content: "© 2025 - Fansite creado por Kassy ";
+      display: block;
+      margin-top: 10px;
+      font-size: 12px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1> FreenBecky World </h1>
+    <p>Todo sobre Freen Sarocha y Becky Armstrong, sus carreras y proyectos</p>
+  </header>
+
+  <nav>
+    <a href="#freen">Freen</a>
+    <a href="#becky">Becky</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#trayectoria">Trayectoria Juntas</a>
+    <a href="#canciones">Canciones</a>
+    <a href="#redes">Redes</a>
+  </nav>
+
+  <!-- FREEN -->
+  <section id="freen">
+    <h2>Freen Sarocha Chankimha</h2>
+    <div class="bio">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\freen.jpg" alt="Freen">
+      <div>
+        <p><strong>Nombre completo:</strong> Freen Sarocha Chankimha</p>
+        <p><strong>Nombre en tailandés:</strong> สโรชา จันทร์กิมหา</p>
+        <p><strong>Apodo:</strong> Freen (ฟรีน)</p>
+        <p><strong>Nacimiento:</strong> 8 de agosto de 1998 (Bangkok, Tailandia)</p>
+        <p><strong>Altura:</strong> 1.65 m</p>
+        <p><strong>Educación:</strong> Licenciada en Ingeniería Industrial por la Universidad de Kasetsart.</p>
+        <p><strong>Profesión:</strong> Actriz y modelo</p>
+        <p><strong>Debut:</strong> 2021 en la serie <em>Secret Crush On You</em></p>
+        <p>Se hizo famosa mundialmente con <em>GAP: The Series</em>, consolidándose como referente del género GL en Asia. 
+        Es reconocida por su elegancia, versatilidad actoral y conexión con sus fans a través de proyectos y fanmeetings internacionales.</p>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- BECKY -->
+  <section id="becky">
+    <h2>Becky Armstrong</h2>
+    <div class="bio">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\becky.jpg" alt="Becky">
+      <div>
+        <p><strong>Nombre completo:</strong> Rebecca Patricia Armstrong</p>
+        <p><strong>Apodo:</strong> Becky</p>
+        <p><strong>Nacimiento:</strong> 5 de diciembre de 2002 (Bangkok, Tailandia)</p>
+        <p><strong>Altura:</strong> 1.67 m</p>
+        <p><strong>Ascendencia:</strong> Tailandesa - Británica</p>
+        <p><strong>Educación:</strong> Estudió en Shrewsbury International School Bangkok.</p>
+        <p><strong>Profesión:</strong> Actriz, modelo y cantante</p>
+        <p><strong>Debut:</strong> 2020 en la serie <em>Senior Secret Love</em></p>
+        <p>Ganó gran popularidad gracias a su papel en <em>GAP: The Series</em>, donde su química con Freen conquistó a fans a nivel global. 
+        Además, ha participado en proyectos musicales, sesiones de modelaje y es una de las actrices jóvenes más reconocidas del género GL.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROYECTOS -->
+  <section id="proyectos">
+    <h2>Series y proyectos destacados</h2>
+
+    <div class="serie">
+  <img src="d:\Users\MARTOPAGO\Videos\fb\scoy.jpg" alt="Secret Crush On You">
+  <div>
+    <h3>Secret Crush On You (2022)</h3>
+    <p><strong>Personajes:</strong> Becky como Daonuea, Freen como Kongkwan.</p>
+    <p><strong>Género:</strong> Comedia romántica / Escolar / BL (Boys' Love)</p>
+    <p><strong>Emisión:</strong> 11 de febrero – 28 de mayo de 2022 (14 episodios).</p>
+    <p>Una comedia romántica juvenil producida por Idol Factory. En la historia principal aparecen varias historias secundarias, 
+    siendo una de ellas la de <strong>Kongkwan y Daonuea</strong>, interpretadas por Freen y Becky.</p>
+    <p><strong>Importancia:</strong> Esta serie marcó la <u>primera aparición juntas de Freen y Becky</u> como dupla en pantalla. 
+    Aunque sus personajes no eran protagonistas principales, la química entre ambas llamó la atención de los fans y de la propia 
+    productora Idol Factory, que poco después decidió darles su primer proyecto como pareja principal en <em>GAP: The Series</em>.</p>
+  </div>
+</div>
+
+</div>
+
+    <div class="serie">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\gap1.jpg.jpg" alt="GAP the Series">
+       <div>
+    <h3>GAP: The Series (2022–2023)</h3>
+    <p><strong>Personajes:</strong> Freen como Sam, Becky como Mon.</p>
+    <p><strong>Género:</strong> Romance / Drama / GL (Girls' Love)</p>
+    <p><strong>Emisión:</strong> 19 de noviembre de 2022 – 11 de febrero de 2023 (12 episodios).</p>
+    <p>Basada en la novela <em>"GAP: Pink Theory"</em> de Devil Planoy, la serie narra la historia de amor entre 
+    <strong>Sam</strong>, una directora ejecutiva fría y estricta, y <strong>Mon</strong>, una joven alegre que la admira 
+    profundamente. Su relación atraviesa diferencias sociales, prejuicios y obstáculos familiares, pero logra abrirse camino 
+    con autenticidad y ternura.</p>
+    <p><strong>Importancia:</strong> Fue la <u>primera serie GL tailandesa de gran escala</u> y se convirtió en un fenómeno 
+    internacional, consolidando a Freen y Becky como referentes de la representación LGBT+ en Asia. Gracias a <em>GAP</em>, 
+    ambas alcanzaron fama global, realizaron fanmeetings en diversos países y se posicionaron como una de las parejas ficticias 
+    más queridas del género.</p>
+  </div>
+</div>
+
+    <div class="serie">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\uranus.jpg" alt="Uranus 2324">
+      <div>
+    <h3>Uranus 2324 (2024)</h3>
+    <p><strong>Género:</strong> Ciencia ficción / Romance / Acción.</p>
+    <p><strong>Estreno:</strong> 2024.</p>
+    <p><strong>Personajes:</strong> Freen como Lin (Linlada Sasinpimon), Becky como Kath.</p>
+    <p>Ambientada en un futuro distópico, la historia se desarrolla en el planeta Urano durante una guerra interplanetaria. 
+    En este contexto de caos y lucha por la supervivencia, surge una historia de amor inesperada entre los personajes de 
+    <strong>Freen</strong> y <strong>Becky</strong>, quienes deben enfrentar tanto los conflictos externos como los dilemas internos 
+    de sus corazones.</p>
+    <p><strong>Importancia:</strong> Es uno de los primeros proyectos cinematográficos de gran presupuesto donde participan juntas, 
+    mostrando otra faceta más allá de las series románticas. Con acción, efectos visuales futuristas y un enfoque en el amor en 
+    tiempos de guerra, <em>Uranus 2324</em> refuerza su versatilidad como actrices y consolida su lugar en la industria del cine asiático.</p>
+  </div>
+</div>
+
+    <div class="serie">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\tlp.jpg" alt="The Loyal Pin">
+      <div>
+    <h3>The Loyal Pin (2024)</h3>
+    <p><strong>Personajes:</strong> Becky como H.S.H. Princess Anilaphat Sawetawarit ("Anin"), Freen como M.R. Pilanthita Kasidit ("Pin").</p>
+    <p><strong>Género:</strong> Drama histórico / Romance / GL (Girls' Love).</p>
+    <p><strong>Emisión:</strong> 4 de agosto – 17 de noviembre de 2024 (16 episodios, ~45–60 min cada uno).</p>
+    <p>Esta serie de época, ambientada en los años 50, narra la relación sentimental entre la princesa Anin y su amiga de la infancia, la noble Lady Pin. Su vínculo se forja desde niñas, pero la distancia (cuando Anin se va a estudiar a Inglaterra) hace que ambas reconozcan sus sentimientos. Al volver, Anin busca estar cerca de Pin pese a que ella ha sido comprometida.</p>
+    <p><strong>Importancia:</strong> Como adaptación de la novela "Pin Phak", esta producción GL de alta factura consolidó aún más a FreenBecky como iconos del género. Ganó el premio a “Mejor Serie” en los Asian TV Awards y destacó por su lujo visual, narrativa sensible y representación LGBTQ+ en contexto histórico.</p>
+  </div>
+</div>
+
+    <div class="serie">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\cranium.jpg" alt="Cranium">
+        <div>
+    <h3>Cranium (2026)</h3>
+    <p><strong>Género:</strong> Ciencia ficción / Thriller psicológico / Investigación / GL (Girls' Love)</p>
+    <p><strong>Personajes:</strong> Freen como Dra. Phinya “Phin” Thananon, Becky como Dra. Bussaya “Bua” Methin.</p>
+    <p><strong>Emisión prevista:</strong> Enero de 2026.</p>
+    <p>Cuando un accidente aéreo revela un cráneo sin identidad, dos forenses rivales —Phin y Bua— se reencuentran tras años. Lo que comienza como una investigación científica se convierte en una exploración emocional, desenterrando secretos, tensiones no resueltas y una conexión que desafía la lógica.</p>
+
+    <p><strong> piloto:</strong> <a href="https://www.youtube.com/watch?v=lgbQKzoliY4" target="_blank">Ver tráiler piloto de Cranium</a></p>
+  </div>
+
+  </div>
+
+    <div class="serie">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\4elements.jpg" alt="4 Elements">
+     <div>
+    <h3>4 Elements (2026)</h3>
+    <p><strong>Género:</strong> Fantasía épica / Romance / GL (Girls' Love)</p>
+    <p><strong>Personajes (The Air):</strong> Becky como Catherine Blew (princesa heredera), Freen como Vayo (guardia real).</p>
+    <p><strong>Estreno previsto:</strong> 2026.</p>
+   <p>Parte del ambicioso mega-proyecto GL <em>4 Elements</em>, que adapta cuatro novelas ambientadas, 
+    Cada historia representa un elemento (Tierra, Agua, Fuego y Aire), y FreenBecky protagonizan <em>The Air</em>, con romance, intriga y  
+    acción.</p>
+    <p><strong>Overture oficial:</strong> 
+      <a href="https://www.youtube.com/watch?v=Jo8yWhGpzBw" target="_blank">
+         “https://www.youtube.com/watch?v=Jo8yWhGpzBw”
+      </a>
+    </p>
+  </div>
+</div>
+  </section>
+
+  <!-- TRAYECTORIA -->
+  <section id="trayectoria">
+    <h2>Trayectoria juntas</h2>
+    <div class="bio">
+      <img src="d:\Users\MARTOPAGO\Videos\fb\FB.jpg" alt="Freen y Becky">
+      <div>
+        <h3>Trayectoria de FreenBecky</h3>
+  <p>Desde su primera colaboración en <em>Secret Crush On You</em> (2021), Freen y Becky se consolidaron como una de las duplas más queridas del entretenimiento tailandés. 
+  Aunque sus papeles no eran protagónicos, su química llamó rápidamente la atención de los fans.</p>
+
+  <p>En 2022, con <em>GAP: The Series</em>, hicieron historia al protagonizar el primer romance GL tailandés con gran difusión internacional. 
+  La serie se volvió tendencia en plataformas digitales, expandiendo el género a nuevas audiencias y colocando a ambas en el mapa mundial.</p>
+
+  <p>Su impacto trascendió la pantalla: realizaron <strong>fanmeetings</strong> en Tailandia, Filipinas, Vietnam, Japón y otros países, atrayendo a miles de fans en cada presentación. 
+ </p>
+
+  <p>En los últimos años han participado en <em>proyectos de cine, fantasía y ciencia ficción</em>, mostrando su versatilidad artística. 
+  Además, han colaborado en campañas publicitarias internacionales y han sido embajadoras de marcas globales.</p>
+
+  <p>Hoy en día, <strong>FreenBecky</strong> no solo representan a una generación de actrices tailandesas, sino que también son un símbolo de unión, amistad y amor para sus seguidores alrededor del mundo.</p>
+</div>
+  </section>
+
+<!-- CANCIONES -->
+<section id="canciones">
+  <h2>Canciones de Freen y becky</h2>
+  <ul>
+    <li>
+      <strong><a href="https://www.youtube.com/watch?v=lvBRWn8qldg" target="_blank">Pink Theory-Freenbecky</a></strong>
+    </li>
+    <li>
+      <strong><a href="https://www.youtube.com/watch?v=z8i7tn6o4zI" target="_blank">No More Blues-Freenbecky</a></strong>
+    </li>
+    <li>
+      <strong><a href="https://www.youtube.com/watch?v=QcsBxsmMrtA" target="_blank">Marry me-Freenbecky</a></strong>
+    </li>
+    <li>
+      <strong><a href="https://youtu.be/j2SPeBnDNtE?si=J3s5_wp0dCNe4JDV" target="_blank">Cheevee–Freenbecky</a></strong>
+    </li>
+    <li>
+      <strong><a href="https://www.youtube.com/watch?v=iAk4bEdyzpY" target="_blank">Pantone-becky</a></strong>
+    </li>
+      <li>
+      <strong><a href="https://www.youtube.com/watch?v=lxiFI9t0G_I" target="_blank">Girlfreen-Freen</a></strong>
+    </li>
+  </ul>
+</section>
+
+  <!-- REDES -->
+  <section id="redes">
+    <h2>Redes sociales oficiales</h2>
+    <ul>
+      <li><a href="https://www.instagram.com/srchafreen/" target="_blank">IG de Freen</a></li>
+      <li><a href="https://x.com/srchafreen" target="_blank">X de Freen</a></li>
+      <li><a href="https://www.instagram.com/beckyarmstrong/" target="_blank">IG de Becky</a></li>
+      <li><a href="https://x.com/AngelssBeckyt" target="_blank">X de Becky</a></li>
+      <li><a href="https://www.instagram.com/idolfactoryth/" target="_blank">Instagram Idol Factory</a></li>
+      <li><a href="https://www.youtube.com/@IDOLFACTORY" target="_blank">Youtube Idol Factory</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Página creada de fan para fans de Freen y Becky </p>
+  </footer>
+</body>
+</html>
